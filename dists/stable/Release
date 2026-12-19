@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 02:09:02 +0000
+Date: Sat, 19 Dec 2026 02:24:43 +0000
 Description: NovaLeads CRM para Linux
 Label: NovaLeads
 Origin: NovaLeads
 Suite: stable
 MD5Sum:
- 64afad139c124c1c055253a40525f715              180 Release
- 57b3ce9d98543807956f6d27e99477b9             4669 main/binary-amd64/Packages
- 90cde4f2d5b3ba366ca8ca3b97b0d000             1321 main/binary-amd64/Packages.gz
+ 16af4f04d910131f71b3a5844ef3abc9              180 Release
+ ac8a38d27bac4e645d181e456c463d33             4671 main/binary-amd64/Packages
+ 0c07fd3e17782dab589fb8baf8d3a6be             1318 main/binary-amd64/Packages.gz
 SHA1:
- 210a4952b29cf49aa55e9de93117cca4f8e7a034              180 Release
- bab5908403865ff7024ff78dc855dcdf2dbca177             4669 main/binary-amd64/Packages
- b9ea356c227529651c7df25ad2c524fb33b11e7e             1321 main/binary-amd64/Packages.gz
+ 6327f0fd63eb65c0442ba69eefefd15f0bd4d8ca              180 Release
+ fcbd544a778e69f48f444fff0a44a2d8d8fb8792             4671 main/binary-amd64/Packages
+ 7349290fb7489b5ac3f95452dbe6bacf7843ec12             1318 main/binary-amd64/Packages.gz
 SHA256:
- 0d75c0bffc1f0bc256f44aee2def9e175ec2f61862f99eed1d210fdc901b6a7c              180 Release
- de4a2dd48fea84b0995c7bc6cb21e6846fe6d3f2b925bcb56c99159d05459038             4669 main/binary-amd64/Packages
- 8d76c3dec1865b38a6544ddf4ea09347ab5d1fb6a3888bd1131a412e6eda10b3             1321 main/binary-amd64/Packages.gz
+ 5fc6bb6893f54a5f5c7cf1ee0818db0b2bd2e7177c9be5326159090c4adc44ae              180 Release
+ 4d41919d69fd17a0b8b3e39b291c26a3d993c8d891d4c5f55d82ab914a37dc89             4671 main/binary-amd64/Packages
+ 9e0afb58b9e501ce2f92026ebffbbd2646662f568306502434dd15a7845d21ff             1318 main/binary-amd64/Packages.gz
 SHA512:
- e63899ee173998f06b970c2f1b047a52d56563300ce839f3883a4cc7dc5a95f65e0ee678a75537e86075ba44e6cc821c9830adc007d95f071ab2d4e6853b1118              180 Release
- e955a805a18796c052637839fdaedb17db7942d81628e76896ba6d40e5fb89fa71c8ee1fa5e75b0a426a4322466eb03cde99a6961f3088ca75e729043b65f6ef             4669 main/binary-amd64/Packages
- 3f4811f263064d62f5ce2048f20b65371b62d988b32fa4e9e6a38d1ee307d20bce19553edffd2b98b1f3324e29ff87becf8f12e36ace356ae73e23747699f541             1321 main/binary-amd64/Packages.gz
+ bcea7ad11230309039bf328df05ca991293654682142149d255e0b929f3a99bdbc4c6b6cd1fa9cac99262db246ef975b411b920b9fdf69a3da1a10fae23f3579              180 Release
+ 84bc39e30604ad253d5daf8db6bffcf7235176ae314c5b4fcba9d41468ed945e2a4916a54a8f33836835840f90f2a29d8dbbee9e6a342f11a29778ee975be272             4671 main/binary-amd64/Packages
+ be2e88f9a304f47bef0f8e951d20ad7f16eee585f30baf0d12c7f94a82790e2361c4200bde772f16e619044358d5fcb57c5309766cfe4647f93f66adb7f778be             1318 main/binary-amd64/Packages.gz

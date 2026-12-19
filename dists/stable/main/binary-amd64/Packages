@@ -1,25 +1,5 @@
 Package: novaleads
 Architecture: amd64
-Version: 1.0.30+104
-Priority: optional
-Section: web
-Maintainer: NovaSoft Technologies <isaac@novasoftcorp.com>
-Installed-Size: 72084
-Depends: libatk1.0-0t64 (>= 2.7.91), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdrm2 (>= 2.4.75), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgbm1 (>= 7.11~1), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.79.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-3-0t64 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libmpv2 (>= 0.29), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libpulse0 (>= 0.99.1), libsecret-1-0 (>= 0.7), libstdc++6 (>= 13.1), libx11-6, libxcomposite1 (>= 1:0.4.5), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxrandr2, zlib1g (>= 1:1.1.4), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
-Recommends: gnome-keyring, pulseaudio-utils, ffmpeg
-Filename: pool/main/n/novaleads/novaleads_1.0.30+104_amd64.deb
-Size: 24123230
-MD5sum: e39bd6615cc2c0de8ca052114156b18f
-SHA1: cc05924a6dc906dbc9856e350dc8daab5da73271
-SHA256: 0261baf1a7adfa89705ec45585f7141731d6ee489eb9c0616fc3f802a2443f37
-SHA512: 9a3e68577d3123ea23e435f24cc374a617e8a26dfed74ed47cec6107f4256a55dfcf12260af09b9e80f8d748245b33ea41d17f1a49094554195f3852953343d9
-Homepage: https://app.novaleadscrm.com
-Description: NovaLeads CRM, ventas por WhatsApp para varias marcas
- Leads, chats de WhatsApp, buckets por campaña, chat y llamadas del equipo,
- agenda, contratos y comisiones de cada marca.
-
-Package: novaleads
-Architecture: amd64
 Version: 1.0.30+105
 Priority: optional
 Section: web
@@ -53,6 +33,26 @@ MD5sum: 8d89d59bd87ae0c2a6799a9313ff41ce
 SHA1: 2074dd5825e54fc1d20af661298e277cce680252
 SHA256: 61bb4c8fd23ae427da78805f3256eb056c6c7404f67a6934027d610f3c239aa5
 SHA512: 3bac69a21ba6a99321d6f3e83c5553bb14e88a512b1939ba36ac00c2b8599df11705be615077b79fe78cca3039fd91ac3419d8d1f9f74767df9457cbbedc11ca
+Homepage: https://app.novaleadscrm.com
+Description: NovaLeads CRM, ventas por WhatsApp para varias marcas
+ Leads, chats de WhatsApp, buckets por campaña, chat y llamadas del equipo,
+ agenda, contratos y comisiones de cada marca.
+
+Package: novaleads
+Architecture: amd64
+Version: 1.0.32+111
+Priority: optional
+Section: web
+Maintainer: NovaSoft Technologies <isaac@novasoftcorp.com>
+Installed-Size: 72084
+Depends: libatk1.0-0t64 (>= 2.7.91), libc6 (>= 2.38), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.14.0), libdrm2 (>= 2.4.75), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgbm1 (>= 7.11~1), libgcc-s1 (>= 3.0), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.79.0), libgstreamer-plugins-base1.0-0 (>= 1.0.0), libgstreamer1.0-0 (>= 1.6.0), libgtk-3-0t64 (>= 3.21.4), libharfbuzz0b (>= 0.6.0), libmpv2 (>= 0.29), libpango-1.0-0 (>= 1.29.4), libpangocairo-1.0-0 (>= 1.14.0), libpulse0 (>= 0.99.1), libsecret-1-0 (>= 0.7), libstdc++6 (>= 13.1), libx11-6, libxcomposite1 (>= 1:0.4.5), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxrandr2, zlib1g (>= 1:1.1.4), gstreamer1.0-plugins-base, gstreamer1.0-plugins-good
+Recommends: gnome-keyring, pulseaudio-utils, ffmpeg
+Filename: pool/main/n/novaleads/novaleads_1.0.32+111_amd64.deb
+Size: 24125246
+MD5sum: 268fcd226e5bbca27c9fcc3ef184dc94
+SHA1: 114ad701f9d2073d54b0fb284436017549376cbb
+SHA256: d9683c19b5b34883842a70fc96674e80a9f15a46bea007adf331558cda4e8d22
+SHA512: c222bc7abf0c12c241d1a17e3656db48e23c3d99ce9103589c033430a2cf4c98f48a4030d142c888a608931da245358230d850ce932e856f68b2124193c86125
 Homepage: https://app.novaleadscrm.com
 Description: NovaLeads CRM, ventas por WhatsApp para varias marcas
  Leads, chats de WhatsApp, buckets por campaña, chat y llamadas del equipo,

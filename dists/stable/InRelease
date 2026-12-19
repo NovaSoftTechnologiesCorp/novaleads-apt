@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Sat, 19 Dec 2026 02:24:43 +0000
+Date: Sat, 19 Dec 2026 11:42:34 +0000
 Description: NovaLeads CRM para Linux
 Label: NovaLeads
 Origin: NovaLeads
 Suite: stable
 MD5Sum:
- 16af4f04d910131f71b3a5844ef3abc9              180 Release
- ac8a38d27bac4e645d181e456c463d33             4671 main/binary-amd64/Packages
- 0c07fd3e17782dab589fb8baf8d3a6be             1318 main/binary-amd64/Packages.gz
+ 1a99dce34f51ff797fb422ec3b5158f1              180 Release
+ 9a60b53028c7be03f8c092a7c3c72798             4671 main/binary-amd64/Packages
+ 282d9795f3639b6d6acdda1e6ea9b3cb             1318 main/binary-amd64/Packages.gz
 SHA1:
- 6327f0fd63eb65c0442ba69eefefd15f0bd4d8ca              180 Release
- fcbd544a778e69f48f444fff0a44a2d8d8fb8792             4671 main/binary-amd64/Packages
- 7349290fb7489b5ac3f95452dbe6bacf7843ec12             1318 main/binary-amd64/Packages.gz
+ aee823842f744f938945ef45f5bb558a0a131f21              180 Release
+ e69dbbf2dc0a5b8b53ba1273099b847fd1f0c20d             4671 main/binary-amd64/Packages
+ cf7424a3968c40fe09e8aa52339a05701ac158ec             1318 main/binary-amd64/Packages.gz
 SHA256:
- 5fc6bb6893f54a5f5c7cf1ee0818db0b2bd2e7177c9be5326159090c4adc44ae              180 Release
- 4d41919d69fd17a0b8b3e39b291c26a3d993c8d891d4c5f55d82ab914a37dc89             4671 main/binary-amd64/Packages
- 9e0afb58b9e501ce2f92026ebffbbd2646662f568306502434dd15a7845d21ff             1318 main/binary-amd64/Packages.gz
+ 50190d1a783680053f9d657ddbf3fb46fdfdc6cf9477ef7c1549c1af62eb8090              180 Release
+ 02b1075c37b90eb9af938927c2ca7cdbeb36ef81900c5a241ac30de871e26708             4671 main/binary-amd64/Packages
+ f6e8eeb66c487283080feb9b1b7899e8718b6f1101871ec2fbf2da1571cb04e2             1318 main/binary-amd64/Packages.gz
 SHA512:
- bcea7ad11230309039bf328df05ca991293654682142149d255e0b929f3a99bdbc4c6b6cd1fa9cac99262db246ef975b411b920b9fdf69a3da1a10fae23f3579              180 Release
- 84bc39e30604ad253d5daf8db6bffcf7235176ae314c5b4fcba9d41468ed945e2a4916a54a8f33836835840f90f2a29d8dbbee9e6a342f11a29778ee975be272             4671 main/binary-amd64/Packages
- be2e88f9a304f47bef0f8e951d20ad7f16eee585f30baf0d12c7f94a82790e2361c4200bde772f16e619044358d5fcb57c5309766cfe4647f93f66adb7f778be             1318 main/binary-amd64/Packages.gz
+ 9b9af0db640de10d9567b539a8a627220413f69d5858a78a105ad5d9d483a1109186df37d47b557736e62010cb4638608be8fbe30235148536dbeb712d43d2c4              180 Release
+ 0d9619d4129a56c7daddaf8259450498184f4127f6463119204bcc22c44fbdcc2165026cc84c51c3e7b7c7220d9ffad8daaf7f83e537d49e37da06af44e1df2d             4671 main/binary-amd64/Packages
+ ad74628de8308e464b99ade30e252ad613ba76405d4fbf58113352da15ed7cadad070b1a51f7ccfc7071141bfc48218b65569ffeec6a3a438dce57780a6498a6             1318 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQB6lZnaIwrttlnl4SLYKae9rKchQUCayXq6wAKCRCLYKae9rKc
-hVhdAPsHZLYHdsQf+Lkg+H9IPXBr3JFhLoqguY27KInSEQxHagD/dMZZYF4gfKDy
-Diyl1v2m0w0siYmarjw/7cpEL1fU5wk=
-=S81/
+iHUEARYKAB0WIQQB6lZnaIwrttlnl4SLYKae9rKchQUCayZtqgAKCRCLYKae9rKc
+hck7AP9iseJz0y0uMw57Ifj3v6UPgIuSavijpC8HpBnB6/pQAgD/RJuoc+vQ3QLL
+YdPtR6VSmfdFnzAhyABnVTaLmRVsfwY=
+=71Nf
 -----END PGP SIGNATURE-----
